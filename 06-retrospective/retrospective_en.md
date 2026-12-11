@@ -1,0 +1,15 @@
+[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+
+# Retrospective: Lab 12
+
+## What Worked Well
+- **TOWS vs. SWOT:** The TOWS matrix forced me to generate actionable strategies. A SWOT analysis alone just sits on a shelf; the TOWS matrix is what you actually present to the Board.
+- **PESTEL Analysis:** It is easy to assume that what works in Europe works everywhere. The PESTEL analysis highlighted critical local differences, such as the BCEAO regulatory environment and the dominance of telecom operators.
+
+## What I Would Do Differently
+- **Stakeholder Mapping:** I would add a "Stakeholder Mapping" exercise to identify the key influencers in Abidjan and Dakar (e.g., local traditional leaders, government ministers, telecom executives). In West Africa, business is built on relationships, not just market analysis.
+- **Competitor Deep Dive:** I would conduct a more detailed analysis of Wave's business model. Understanding exactly how they offer zero-fee transfers would be essential before entering the market.
+
+## Residual Risks
+- The roadmap assumes a stable political environment. A sudden coup d'état or regulatory change could derail the entire 12-month plan.
+- The financial projections for the local banking partners are estimates. A formal RFP (Request for Proposal) process would be needed to validate them.

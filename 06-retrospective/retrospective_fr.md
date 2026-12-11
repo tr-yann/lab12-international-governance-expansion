@@ -1,0 +1,15 @@
+[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+
+# Retour d'Expérience : Lab 12
+
+## Ce qui a bien fonctionné
+- **TOWS vs. SWOT :** La matrice TOWS m'a forcé à générer des stratégies actionnables. Une analyse SWOT seule reste sur une étagère ; la matrice TOWS est ce que vous présentez réellement au Conseil.
+- **Analyse PESTEL :** Il est facile de supposer que ce qui fonctionne en Europe fonctionne partout. L'analyse PESTEL a mis en évidence des différences locales critiques, telles que l'environnement réglementaire de la BCEAO et la domination des opérateurs télécoms.
+
+## Ce que je ferais différemment
+- **Cartographie des Parties Prenantes :** J'ajouterais un exercice de "Cartographie des Parties Prenantes" pour identifier les influenceurs clés à Abidjan et Dakar (ex: chefs traditionnels locaux, ministres du gouvernement, dirigeants de télécoms). En Afrique de l'Ouest, les affaires se construisent sur les relations, pas seulement sur l'analyse de marché.
+- **Analyse Approfondie des Concurrents :** Je mènerais une analyse plus détaillée du modèle économique de Wave. Comprendre exactement comment ils offrent des transferts à frais nuls serait essentiel avant d'entrer sur le marché.
+
+## Risques Résiduels
+- La feuille de route suppose un environnement politique stable. Un coup d'État soudain ou un changement réglementaire pourrait faire dérailler tout le plan de 12 mois.
+- Les projections financières pour les partenaires bancaires locaux sont des estimations. Un processus formel d'appel d'offres (RFP) serait nécessaire pour les valider.
