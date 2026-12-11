@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](swot-tows_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](swot-tows_fr.md) | 🇬🇧 English Version
 
 # SWOT and TOWS Analysis
 
@@ -8,7 +8,7 @@
 - Strong technical infrastructure and security architecture (ISO 27001 certified).
 - Deep expertise in European financial regulations (DORA, GDPR).
 - Solid financial backing and profitability in Europe.
-- French-speaking management, which facilitates communication in West Africa.
+- French-speaking management, which helps communication in West Africa.
 
 ### Weaknesses (Internal)
 - No local brand recognition in West Africa.
@@ -34,7 +34,7 @@
 
 ### SO Strategies (Strengths + Opportunities)
 *Use internal strengths to capture external opportunities.*
-- **SO1:** Leverage our ISO 27001 and DORA expertise to offer a "premium security" mobile money platform, targeting high-net-worth clients and corporate businesses that are afraid of local fraud.
+- **SO1:** use our ISO 27001 and DORA expertise to offer a "premium security" mobile money platform, targeting high-net-worth clients and corporate businesses that are afraid of local fraud.
 - **SO2:** Use our French-speaking management to easily negotiate partnerships with local banks and the BCEAO.
 
 ### ST Strategies (Strengths + Threats)

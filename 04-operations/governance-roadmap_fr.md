@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](governance-roadmap_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](governance-roadmap_en.md) | 🇫🇷 Version Française
 
 # Feuille de Route de Gouvernance et d'Expansion sur 12 Mois
 

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](swot-tows_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](swot-tows_en.md) | 🇫🇷 Version Française
 
 # Analyse SWOT et TOWS
 

@@ -1,4 +1,4 @@
-# Lab 12: International Governance and Strategic Expansion
+﻿# Lab 12: International Governance and Strategic Expansion
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -15,7 +15,7 @@ A European financial technology (FinTech) company wants to expand into West Afri
 ## Repository Structure
 - `01-context/`: The expansion scenario.
 - `02-architecture/`: PESTEL and Porter's Five Forces analysis.
-- `03-implementation/`: SWOT and TOWS matrices.
+- `03-put in placeation/`: SWOT and TOWS matrices.
 - `04-operations/`: The 12-month governance roadmap.
 - `05-governance/`: The cross-border risk matrix.
 
@@ -41,7 +41,7 @@ Une entreprise européenne de technologie financière (FinTech) souhaite s'éten
 ## Structure du Répertoire
 - `01-context/` : Le scénario d'expansion.
 - `02-architecture/` : Analyse PESTEL et les Cinq Forces de Porter.
-- `03-implementation/` : Matrices SWOT et TOWS.
+- `03-put in placeation/` : Matrices SWOT et TOWS.
 - `04-operations/` : La feuille de route de gouvernance sur 12 mois.
 - `05-governance/` : La matrice de risque transfrontalière.
 

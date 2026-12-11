@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](governance-roadmap_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](governance-roadmap_fr.md) | 🇬🇧 English Version
 
 # 12-Month Governance and Expansion Roadmap
 
@@ -13,7 +13,7 @@
 **Objective:** Deploy the technology platform securely.
 - **Month 4:** Set up the local office with physical security controls (access badges, CCTV, redundant power).
 - **Month 5:** Deploy the cloud infrastructure. Host data locally or in a trusted regional data center (e.g., in Côte d'Ivoire) to comply with local data sovereignty laws.
-- **Month 6:** Integrate local payment rails (mobile money APIs) and implement fraud detection rules tailored to local threats (SIM swapping).
+- **Month 6:** Integrate local payment rails (mobile money APIs) and put in place fraud detection rules tailored to local threats (SIM swapping).
 - **Security Milestone:** Pass an external penetration test of the local payment platform.
 
 ## Phase 3: Operational Readiness & Threat Intelligence (Months 7-9)

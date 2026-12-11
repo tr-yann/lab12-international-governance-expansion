@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](pestel-porter_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](pestel-porter_en.md) | 🇫🇷 Version Française
 
 # Analyse du Macro-Environnement et du Secteur
 
@@ -24,7 +24,7 @@
 
 ### Environnemental
 - **Climat :** La chaleur extrême peut affecter le refroidissement des datacenters et la fiabilité du matériel.
-- **Énergie :** Les coupures d'électricité fréquentes nécessitent des générateurs de secours robustes pour les bureaux locaux.
+- **Énergie :** Les coupures d'électricité fréquentes nécessitent des générateurs de secours solides pour les bureaux locaux.
 
 ### Légal
 - **Protection des Données :** La Convention de Malabo (Union Africaine) et les lois locales (Loi ivoirienne 2013-450, Loi sénégalaise 2008-12) sont fortement inspirées du RGPD mais comportent des spécificités locales (ex: enregistrement local obligatoire).

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](risk-matrix_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](risk-matrix_en.md) | 🇫🇷 Version Française
 
 # Matrice de Risque Transfrontalière
 

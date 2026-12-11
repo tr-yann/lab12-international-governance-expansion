@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](pestel-porter_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](pestel-porter_fr.md) | 🇬🇧 English Version
 
 # Macro-Environment and Industry Analysis
 
@@ -24,7 +24,7 @@
 
 ### Environmental
 - **Climate:** Extreme heat can affect data center cooling and hardware reliability.
-- **Power:** Frequent power outages require robust backup generators for local offices.
+- **Power:** Frequent power outages require solid backup generators for local offices.
 
 ### Legal
 - **Data Protection:** The Malabo Convention (African Union) and local laws (Ivorian Law 2013-450, Senegalese Law 2008-12) are heavily inspired by GDPR but have local specificities (e.g., mandatory local registration).
