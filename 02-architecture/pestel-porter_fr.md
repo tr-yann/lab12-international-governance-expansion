@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](pestel-porter_en.md) | 🇫🇷 Version Française
+﻿[Read in English](pestel-porter_en.md) | Version Française
 
 # Analyse du Macro-Environnement et du Secteur
 
@@ -48,3 +48,4 @@
 
 ### Rivalité Concurrentielle (Élevée)
 - **Pourquoi :** Le marché est encombré. Wave (une application de mobile money à bas coût) a perturbé le marché avec des frais nuls. Les banques traditionnelles lancent également leurs propres applications.
+

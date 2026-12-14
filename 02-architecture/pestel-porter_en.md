@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](pestel-porter_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](pestel-porter_fr.md) | English Version
 
 # Macro-Environment and Industry Analysis
 
@@ -48,3 +48,4 @@
 
 ### Competitive Rivalry (High)
 - **Why:** The market is crowded. Wave (a low-cost mobile money app) has disrupted the market with zero fees. Traditional banks are also launching their own apps.
+

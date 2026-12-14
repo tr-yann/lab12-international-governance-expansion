@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](risk-matrix_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](risk-matrix_fr.md) | English Version
 
 # Cross-Border Risk Matrix
 
@@ -14,3 +14,4 @@ Expanding internationally introduces risks that do not exist in the domestic mar
 | **RISK-03** | **Telecom Blockage:** Orange or MTN blocks access to USSD channels to favor their own mobile money products. | High | High | Build a smartphone app (iOS/Android) that bypasses USSD. Negotiate a long-term wholesale agreement with the telecoms before launch. | CEO |
 | **RISK-04** | **Local Insider Threat:** Local employees are coerced or bribed to help fraud or leak data. | Medium | High | put in place strict Segregation of Duties (SoD) in the Abidjan office. Enforce mandatory two-week vacation policies for privileged users. | Local CISO |
 | **RISK-05** | **Currency Fluctuation:** The CFA Franc is pegged to the Euro, but banking partner fees or inflation could affect profitability. | Low | Medium | Maintain a buffer in the local currency. Partner with a bank that offers favorable conversion rates. | CFO |
+

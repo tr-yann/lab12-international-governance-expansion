@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](swot-tows_en.md) | 🇫🇷 Version Française
+﻿[Read in English](swot-tows_en.md) | Version Française
 
 # Analyse SWOT et TOWS
 
@@ -51,3 +51,4 @@
 *Minimiser les faiblesses internes et éviter les menaces externes.*
 - **WT1 :** Ne pas concurrencer directement Wave sur le prix (frais nuls). Au lieu de cela, se concentrer sur un marché de niche (ex: paiements transfrontaliers B2B entre l'Europe et l'Afrique) où nous pouvons facturer des frais premium pour la sécurité et la rapidité.
 - **WT2 :** Éviter de dépendre uniquement des canaux USSD des télécoms. Développer une application smartphone et un portail web pour contourner la puissance d'Orange et de MTN.
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 12
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - La feuille de route suppose un environnement politique stable. Un coup d'État soudain ou un changement réglementaire pourrait faire dérailler tout le plan de 12 mois.
 - Les projections financières pour les partenaires bancaires locaux sont des estimations. Un processus formel d'appel d'offres (RFP) serait nécessaire pour les valider.
+

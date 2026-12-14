@@ -1,6 +1,6 @@
 ﻿# Lab 12: International Governance and Strategic Expansion
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A European financial technology (FinTech) company wants to expand into West Africa (specifically Côte d'Ivoire and Senegal). They have a strong product, but they lack the local regulatory knowledge, the security governance structure, and the market intelligence to enter safely. The CEO has hired a strategic advisor to conduct a full market entry analysis and design a local governance framework.
@@ -22,7 +22,7 @@ A European financial technology (FinTech) company wants to expand into West Afri
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -46,6 +46,7 @@ Une entreprise européenne de technologie financière (FinTech) souhaite s'éten
 - `05-governance/` : La matrice de risque transfrontalière.
 
 </details>
+
 
 
 

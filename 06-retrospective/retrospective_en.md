@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 12
 
@@ -13,3 +13,4 @@
 ## Residual Risks
 - The roadmap assumes a stable political environment. A sudden coup d'état or regulatory change could derail the entire 12-month plan.
 - The financial projections for the local banking partners are estimates. A formal RFP (Request for Proposal) process would be needed to validate them.
+

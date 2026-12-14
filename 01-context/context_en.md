@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: FinTech Expansion into West Africa
 
@@ -16,3 +16,4 @@ EuroPay cannot simply "copy and paste" its European model into Africa. The regul
 2. **Actionable Strategy:** A TOWS matrix that clearly defines how EuroPay will use its European strengths to capture local opportunities.
 3. **Local Governance:** A proposed organizational structure for the West African entity, including reporting lines back to Paris.
 4. **Risk Management:** Identification of the top 5 risks of this expansion and the mitigation strategies.
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](governance-roadmap_en.md) | 🇫🇷 Version Française
+﻿[Read in English](governance-roadmap_en.md) | Version Française
 
 # Feuille de Route de Gouvernance et d'Expansion sur 12 Mois
 
@@ -28,3 +28,4 @@
 - **Mois 10 :** Lancement en douceur avec une base d'utilisateurs limitée.
 - **Mois 11 :** Lancement commercial complet. Surveiller de près les métriques KPI/KRI.
 - **Mois 12 :** Mener la première revue trimestrielle d'activité avec le Conseil de Paris. Évaluer le registre des risques et ajuster la stratégie.
+

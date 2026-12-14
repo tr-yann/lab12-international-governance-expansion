@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](governance-roadmap_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](governance-roadmap_fr.md) | English Version
 
 # 12-Month Governance and Expansion Roadmap
 
@@ -28,3 +28,4 @@
 - **Month 10:** Soft launch with a limited user base.
 - **Month 11:** Full commercial launch. Monitor KPI/KRI metrics closely.
 - **Month 12:** Conduct the first quarterly business review with the Paris Board. Assess the risk register and adjust the strategy.
+

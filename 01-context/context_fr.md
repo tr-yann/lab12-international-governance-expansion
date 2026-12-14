@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : Expansion d'une FinTech en Afrique de l'Ouest
 
@@ -16,3 +16,4 @@ EuroPay ne peut pas sput in place "copier-coller" son modèle européen en Afriq
 2. **Stratégie Actionnable :** Une matrice TOWS qui définit clairement comment EuroPay utilisera ses forces européennes pour saisir les opportunités locales.
 3. **Gouvernance Locale :** Une structure organisationnelle proposée pour l'entité ouest-africaine, y compris les lignes de reporting vers Paris.
 4. **Gestion des Risques :** Identification des 5 principaux risques de cette expansion et des stratégies d'atténuation.
+
