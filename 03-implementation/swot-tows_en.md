@@ -39,7 +39,7 @@
 
 ### ST Strategies (Strengths + Threats)
 *Use internal strengths to avoid external threats.*
-- **ST1:** Deploy our advanced European anti-fraud algorithms (machine learning) to combat the local SIM swapping threat, turning our security into a competitive advantage against Wave and Orange Money.
+- **ST1:** Deploy rule-based transaction limits, device-binding controls, SIM-change risk checks, step-up verification and human fraud review to reduce SIM-swap losses without relying on opaque automated scoring.
 - **ST2:** Build redundant infrastructure (backup data centers) to mitigate the risk of local power outages or political instability.
 
 ### WO Strategies (Weaknesses + Opportunities)
@@ -52,3 +52,22 @@
 - **WT1:** Do not compete directly with Wave on price (zero fees). Instead, focus on a niche market (e.g., B2B cross-border payments between Europe and Africa) where we can charge premium fees for security and speed.
 - **WT2:** Avoid relying solely on telecom USSD channels. Develop a smartphone app and a web portal to bypass the power of Orange and MTN.
 
+
+
+## 3. Market-entry roadmap and decision gates
+
+| Gate | Required evidence | Go / no-go decision |
+| --- | --- | --- |
+| Market validation | Country-level demand, customer segments, competitor pricing, distribution economics and partner mapping | Confirm a defensible target segment and value proposition |
+| Regulatory and operating readiness | Written local legal opinion, licensing route, BCEAO/UMOA requirements, AML/CFT controls, consumer protection, data-protection assessment, local settlement and liquidity model | Do not launch regulated services until approvals and accountable local arrangements are in place |
+| Controlled pilot | Signed partner agreements, tested onboarding and support, fraud-response process, reconciled settlement, incident escalation and exit arrangements | Expand only after service, control and customer outcomes meet agreed thresholds |
+
+### Initial performance indicators
+
+- Regulatory: licensing milestones achieved; material compliance findings overdue; regulatory submissions on time.
+- Commercial: active customers, activation-to-first-transaction conversion, customer acquisition cost and contribution margin by segment.
+- Operational: service availability, transaction success rate, settlement breaks and customer-support resolution time.
+- Risk and trust: fraud loss as a share of transaction value, confirmed account-takeover cases, complaint rate, chargebacks and time to contain incidents.
+- Localization: local partner concentration, local management coverage, critical-role vacancies and staff retention.
+
+Targets must be approved after baseline measurement and validated country by country; no regional average should substitute for local evidence.
