@@ -71,3 +71,22 @@
 - Localisation : concentration des partenaires locaux, couverture managériale locale, postes critiques vacants et fidélisation des équipes.
 
 Les objectifs doivent être approuvés après mesure d'une situation de référence et validés pays par pays ; une moyenne régionale ne remplace pas des preuves locales.
+
+## 4. Cadre EGM de gouvernance de l'expansion
+
+La décision d'expansion est évaluée au moyen de trois dimensions liées. Chaque dimension est notée de 1 (exposition faible / pression maîtrisable) à 5 (exposition élevée / pression sévère), sur la base de preuves propres au pays et non d'hypothèses régionales.
+
+| Dimension | Éléments évalués | Exemples de preuves |
+|---|---|---|
+| Incertitude du marché | Évolution réglementaire, stabilité politique, réaction concurrentielle, conditions de change/règlement et volatilité de la demande | Avis juridiques, publications du régulateur, due diligence des partenaires, études clients et scénarios |
+| Pression opérationnelle | Maturité des contrôles, support local, liquidité, résilience technologique, concentration des partenaires et capacité managériale | Tests de contrôles, métriques de service, tests de résistance de liquidité, exercices d'incident et capacité des équipes |
+| Durabilité des effectifs | Charge de travail, couverture du management local, postes critiques vacants, fidélisation, formation, sécurité et qualité des conditions de travail | Indicateurs de charge, attrition, engagement, formations, signalements sécurité et retours confidentiels des salariés |
+
+### Zones de décision
+
+- **Safe :** Les preuves sont suffisantes ; les trois dimensions restent maîtrisables ; aucun écart critique réglementaire, opérationnel ou social n'est ouvert. Le pilote approuvé peut être engagé.
+- **Strain :** Une ou plusieurs dimensions présentent une pression durable. Limiter la croissance, financer les actions correctives, renforcer la supervision managériale et réévaluer avant le jalon d'expansion suivant.
+- **Critical :** Une exigence juridique, un contrôle, la liquidité, la résilience ou une garantie relative aux effectifs est gravement compromis, ou une dimension atteint un niveau sévère. Suspendre l'expansion ou les services concernés jusqu'à l'approbation d'un plan de rétablissement testé par le propriétaire du risque.
+- **Sustainable Performance :** Le marché cible est viable commercialement, les contrôles opérationnels restent efficaces et les indicateurs relatifs aux effectifs demeurent dans les seuils de durabilité approuvés sur plusieurs périodes de revue. Il s'agit de l'état cible à long terme, pas d'un statut ponctuel de lancement.
+
+Ne pas calculer de score composite unique avant l'approbation des pondérations, des critères de qualité des preuves et des seuils d'escalade. Un bon résultat commercial ne doit jamais compenser une défaillance critique liée aux effectifs ou à la réglementation.
