@@ -71,3 +71,22 @@
 - Localization: local partner concentration, local management coverage, critical-role vacancies and staff retention.
 
 Targets must be approved after baseline measurement and validated country by country; no regional average should substitute for local evidence.
+
+## 4. EGM expansion governance framework
+
+The expansion decision is assessed through three linked dimensions. Score each dimension from 1 (low exposure / manageable) to 5 (high exposure / severe pressure), using country-specific evidence rather than regional assumptions.
+
+| Dimension | What is assessed | Evidence examples |
+|---|---|---|
+| Market uncertainty | Regulatory change, political stability, competitor response, currency/settlement conditions and customer demand volatility | Legal opinions, regulator publications, partner due diligence, customer research and scenario analysis |
+| Operational pressure | Readiness of controls, local support, liquidity, technology resilience, partner concentration and management capacity | Control test results, service metrics, liquidity stress tests, incident exercises and staffing capacity |
+| Workforce sustainability | Workload, local leadership coverage, critical-role vacancies, retention, training, employee safety and quality of working conditions | Workload indicators, attrition, engagement, training completion, safety reporting and confidential employee feedback |
+
+### Decision zones
+
+- **Safe:** Evidence is adequate; all three dimensions are manageable; no critical regulatory, operational or workforce control gap is open. Proceed with the approved pilot scope.
+- **Strain:** One or more dimensions show sustained pressure. Limit growth, fund corrective actions, increase management oversight and reassess before the next expansion gate.
+- **Critical:** A material legal, control, liquidity, resilience or workforce safeguard is breached, or any dimension reaches a severe level. Pause expansion or affected services until the risk owner approves a tested recovery plan.
+- **Sustainable Performance:** The target market is commercially viable, operational controls remain effective, and workforce indicators remain within approved sustainability thresholds over successive review periods. This is the desired steady-state outcome, not a one-off launch status.
+
+Do not calculate a single composite score until the organisation has approved weights, evidence quality standards and escalation thresholds. A strong commercial result must not offset a critical workforce or regulatory failure.
