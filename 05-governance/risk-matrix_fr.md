@@ -1,17 +1,18 @@
-﻿[Read in English](risk-matrix_en.md) | Version Française
+[Read in English](risk-matrix_en.md) | Version Française
 
-# Matrice de Risque Transfrontalière
+# Matrice des risques transfrontaliers
 
-## 1. Objectif
-L'expansion internationale introduit des risques qui n'existent pas sur le marché domestique. Cette matrice de risque identifie les 5 principaux risques de l'expansion en Afrique de l'Ouest et les stratégies d'atténuation.
+## 1. Objectif et base d'évaluation
+Il s'agit d'un registre de risques illustratif pour un cas hypothétique d'entrée sur les marchés ivoirien et sénégalais. Les niveaux de probabilité et d'impact constituent des hypothèses initiales, et non des constats actuels sur les risques pays. Les valider au moyen d'avis juridiques locaux, de publications des autorités, de due diligence partenaires, d'études clients et de preuves opérationnelles. Désigner un responsable redevable et une date de revue avant toute utilisation.
 
-## 2. Matrice d'Évaluation des Risques
+## 2. Matrice d'évaluation des risques
 
-| ID Risque | Description du Risque | Probabilité | Impact | Stratégie d'Atténuation | Propriétaire |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **RISK-01** | **Rejet Réglementaire :** La BCEAO refuse ou retarde la licence en raison de processus KYC/AML incomplets. | Moyenne | Élevé | Recruter un cabinet de conseil local au Mois 1 avec une expérience directe de la navigation dans les réglementations de la BCEAO. | Juridique/Conformité |
-| **RISK-02** | **Conflit de Souveraineté des Données :** Les lois locales (Convention de Malabo) entrent en conflit avec le RGPD, rendant illégal le transfert de données vers l'Europe. | Élevée | Élevé | Mettre en œuvre une architecture de données "locale d'abord". Conserver les données des utilisateurs ouest-africains dans un datacenter local. Utiliser les Clauses Contractuelles Types (CCT) uniquement si strictement nécessaire. | CTO/CISO |
-| **RISK-03** | **Blocage Télécom :** Orange ou MTN bloque l'accès aux canaux USSD pour favoriser leurs propres produits de mobile money. | Élevée | Élevé | Développer une application smartphone (iOS/Android) qui contourne l'USSD. Négocier un accord de gros à long terme avec les télécoms avant le lancement. | CEO |
-| **RISK-04** | **Menace Interne Locale :** Des employés locaux sont contraints ou soudoyés pour faciliter la fraude ou divulguer des données. | Moyenne | Élevé | Mettre en œuvre une stricte Séparation des Tâches (SoD) dans le bureau d'Abidjan. Imposer des politiques de congés obligatoires de deux semaines pour les utilisateurs privilégiés. | CISO Local |
-| **RISK-05** | **Fluctuation Monétaire :** Le Franc CFA est arrimé à l'Euro, mais les frais des partenaires bancaires ou l'inflation pourraient affecter la rentabilité. | Faible | Moyen | Maintenir une réserve en monnaie locale. S'associer à une banque offrant des taux de conversion favorables. | CFO |
+| ID | Description du risque | Probabilité initiale | Impact initial | Traitement et preuves requises | Responsable redevable |
+|---|---|---|---|---|---|
+| RISK-01 | Le parcours d'autorisation ou d'agrément est mal compris, incomplet ou retardé. | Moyenne | Élevé | Obtenir un avis juridique local écrit ; confirmer la classification du service, le parcours d'agrément, les fonds propres, la gouvernance, la protection des fonds, la LBC/FT et la protection des consommateurs auprès de la BCEAO/UEMOA et des autorités nationales. | Juridique / Conformité |
+| RISK-02 | Les flux transfrontaliers de données ne respectent pas les exigences applicables de protection des données ou de transfert. | Moyenne | Élevé | Cartographier les rôles responsable/sous-traitant, catégories de données, hébergement, accès du support et transferts ultérieurs ; évaluer le droit national, le RGPD lorsqu'il s'applique, les mécanismes de transfert, formalités auprès des autorités et garanties effectives. L'hébergement local n'est ni automatiquement obligatoire ni suffisant. | DPO / Juridique / RSSI |
+| RISK-03 | L'accès aux télécoms, aux moyens de paiement ou à la distribution par agents est indisponible ou commercialement contraint. | Moyenne | Élevé | Valider les dépendances techniques et commerciales ; négocier des conditions d'accès et de service documentées ; évaluer l'interopérabilité, les alternatives, la concentration et la continuité. Ne pas supposer sans preuve qu'un fournisseur bloquera l'accès pour favoriser son propre service. | Partenariats / COO |
+| RISK-04 | Une fraude interne, une coercition ou une divulgation non autorisée affecte les opérations. | Moyenne | Élevé | Appliquer les accès par rôle, la séparation des tâches, la double validation des transactions sensibles, la surveillance, les vérifications préalables lorsque la loi le permet, les dispositifs d'alerte protégés et les revues périodiques des accès. Envisager congés ou rotation de postes uniquement lorsque cela est licite et proportionné ; il ne s'agit pas d'obligations universelles. | Opérations locales / RSSI |
+| RISK-05 | Les coûts de règlement, l'inflation, les contraintes de liquidité ou les frais partenaires dégradent l'économie du service. | Moyenne | Moyenne | Modéliser la liquidité en monnaie locale, les délais de règlement, les frais, l'inflation, les frais bancaires et les scénarios de stress. L'arrimage XOF/EUR réduit la volatilité directe du taux de change mais n'élimine pas ces risques. | DAF / Trésorerie |
 
+Réévaluer les niveaux lorsque les hypothèses ou les preuves évoluent. Un score de risque facilite la priorisation mais ne remplace pas une décision documentée.
