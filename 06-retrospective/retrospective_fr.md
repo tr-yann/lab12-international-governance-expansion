@@ -14,3 +14,6 @@
 - La feuille de route suppose un environnement politique stable. Un coup d'État soudain ou un changement réglementaire pourrait faire dérailler tout le plan de 12 mois.
 - Les projections financières pour les partenaires bancaires locaux sont des estimations. Un processus formel d'appel d'offres (RFP) serait nécessaire pour les valider.
 
+## Note sur les preuves et l'interprétation
+
+Les observations relatives aux pays et concurrents dans cette étude de cas sont des hypothèses à valider, et non une étude de marché actuelle ou des conclusions juridiques. Les exigences d'agrément, de transfert de données, de fiscalité, de protection des consommateurs et de LBC/FT doivent être confirmées pour le service, l'entité juridique et la date de lancement précis auprès de conseils et autorités locales compétents.
