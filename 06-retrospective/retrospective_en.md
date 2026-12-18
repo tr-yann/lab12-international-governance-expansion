@@ -14,3 +14,6 @@
 - The roadmap assumes a stable political environment. A sudden coup d'état or regulatory change could derail the entire 12-month plan.
 - The financial projections for the local banking partners are estimates. A formal RFP (Request for Proposal) process would be needed to validate them.
 
+## Evidence and interpretation note
+
+Country and competitor observations in this case study are hypotheses to validate, not current market research or legal conclusions. Licensing, data-transfer, tax, consumer-protection and AML/CFT requirements must be confirmed for the precise service, legal entity and launch date with competent local advisers and authorities.
