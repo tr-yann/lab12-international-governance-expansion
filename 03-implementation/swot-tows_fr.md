@@ -90,3 +90,7 @@ La décision d'expansion est évaluée au moyen de trois dimensions liées. Chaq
 - **Sustainable Performance :** Le marché cible est viable commercialement, les contrôles opérationnels restent efficaces et les indicateurs relatifs aux effectifs demeurent dans les seuils de durabilité approuvés sur plusieurs périodes de revue. Il s'agit de l'état cible à long terme, pas d'un statut ponctuel de lancement.
 
 Ne pas calculer de score composite unique avant l'approbation des pondérations, des critères de qualité des preuves et des seuils d'escalade. Un bon résultat commercial ne doit jamais compenser une défaillance critique liée aux effectifs ou à la réglementation.
+
+## Note sur les preuves et les hypothèses
+
+Cette analyse SWOT/TOWS est un exercice stratégique hypothétique. Les affirmations relatives à la certification ISO 27001, à la rentabilité européenne, aux ressources financières, à la croissance du marché, aux prix des concurrents, à l'innovation bancaire et à la politique de la BCEAO constituent des hypothèses de scénario, et non des faits vérifiés concernant une entreprise réelle ou le marché actuel. Valider chaque élément au moyen de documents d'entreprise datés, de publications des autorités, de données financières, d'études clients et de preuves concurrentielles avant toute décision d'investissement ou d'entrée sur le marché. L'arrimage XOF/EUR réduit la volatilité directe du taux de change mais ne supprime pas les risques de liquidité, d'inflation, de frais ou de pays.
