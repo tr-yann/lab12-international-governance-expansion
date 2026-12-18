@@ -90,3 +90,7 @@ The expansion decision is assessed through three linked dimensions. Score each d
 - **Sustainable Performance:** The target market is commercially viable, operational controls remain effective, and workforce indicators remain within approved sustainability thresholds over successive review periods. This is the desired steady-state outcome, not a one-off launch status.
 
 Do not calculate a single composite score until the organisation has approved weights, evidence quality standards and escalation thresholds. A strong commercial result must not offset a critical workforce or regulatory failure.
+
+## Evidence and assumption note
+
+This SWOT/TOWS is a hypothetical strategy exercise. Statements about ISO 27001 certification, European profitability, financial backing, market growth, competitor pricing, bank innovation and BCEAO policy are scenario assumptions or hypotheses, not verified facts about an actual company or current market. Validate each item using dated company records, regulator publications, financial data, customer research and competitor evidence before using it for an investment or market-entry decision. The XOF/EUR peg reduces direct exchange-rate volatility but does not remove liquidity, inflation, fee or country risks.
