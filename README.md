@@ -1,5 +1,9 @@
 ﻿# Lab 12: International Governance and Strategic Expansion
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -26,6 +30,7 @@ A European financial technology (FinTech) company wants to expand into West Afri
 
 <br>
 
+<a id="french-version"></a>
 # Lab 12 : Gouvernance Internationale et Expansion Stratégique
 
 ## Le Problème Métier
