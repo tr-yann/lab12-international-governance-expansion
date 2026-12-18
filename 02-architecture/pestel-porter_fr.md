@@ -1,51 +1,47 @@
-﻿[Read in English](pestel-porter_en.md) | Version Française
+[Read in English](pestel-porter_en.md) | Version Française
 
-# Analyse du Macro-Environnement et du Secteur
+# Analyse du macro-environnement et du secteur
 
-## 1. Analyse PESTEL : Afrique de l'Ouest (Côte d'Ivoire & Sénégal)
+## 1. Analyse PESTEL : Côte d'Ivoire et Sénégal
 
-### Politique
-- **Stabilité :** Les deux pays sont relativement stables par rapport à leurs voisins, mais les changements réglementaires peuvent être rapides.
-- **Initiatives Gouvernementales :** Forte volonté de digitalisation et d'inclusion financière.
+### Politique et réglementation
+- **Orientations publiques :** les deux marchés connaissent des initiatives publiques relatives à la digitalisation et à l'inclusion financière. Vérifier les programmes et priorités réglementaires actuels auprès de sources locales.
+- **Évolutions réglementaires :** suivre les règles nationales et les exigences de l'UEMOA ; les agréments et attentes de supervision dépendent des services de paiement exacts et de la structure juridique.
 
 ### Économique
-- **Croissance :** Forte croissance du PIB et classe moyenne en pleine expansion.
-- **Monnaie :** Le Franc CFA est arrimé à l'Euro, ce qui réduit le risque de change pour une entreprise européenne.
-- **Inflation :** Relativement maîtrisée, mais les prix de l'alimentation et de l'énergie peuvent fluctuer.
+- **Monnaie :** la Côte d'Ivoire et le Sénégal utilisent le franc CFA d'Afrique de l'Ouest (XOF), arrimé à l'euro. Cela réduit la volatilité directe du taux EUR/XOF, sans supprimer les risques de liquidité, de convertibilité, d'inflation, de tarification ou les autres risques pays.
+- **Demande et accessibilité financière :** évaluer la répartition des revenus, les montants des transactions, les frais, l'acceptation par les commerçants et les coûts d'acquisition des clients à partir de données récentes propres à chaque pays.
 
 ### Social
-- **Pénétration Mobile :** Pénétration du téléphone mobile extrêmement élevée, mais pénétration des smartphones plus faible.
-- **Confiance :** Forte dépendance à l'égard des espèces, mais confiance croissante dans le mobile money (Orange Money, MTN MoMo, Wave).
-- **Langue :** Le français est la langue officielle, ce qui est un avantage majeur pour une entreprise basée à Paris.
+- **Comportements des clients :** analyser séparément l'usage des espèces, l'adoption du mobile money, la confiance, l'accessibilité et les attentes en matière de protection des consommateurs dans chaque pays.
+- **Langue et conception du service :** le français est une langue officielle dans les deux pays, mais la communication et l'assistance aux clients doivent tenir compte des pratiques linguistiques locales et des besoins d'accessibilité.
 
 ### Technologique
-- **Infrastructure :** La connectivité Internet s'améliore mais peut être peu fiable en dehors des grandes villes. La 4G est répandue, la 5G émerge.
-- **Cybersécurité :** Moindre maturité dans la sensibilisation à la cybersécurité. Risque élevé de malwares mobiles et de SIM swapping.
+- **Connectivité :** évaluer la couverture mobile, la qualité de service, l'interopérabilité des paiements, la résilience électrique et la connectivité cloud selon les villes et les fournisseurs ciblés.
+- **Cybersécurité et fraude :** évaluer le SIM swapping, la prise de contrôle de comptes, l'ingénierie sociale, la fraude des agents et la fraude aux paiements à partir de données actuelles sur les menaces et les pertes. Ne pas supposer qu'un profil de risque régional unique s'applique à tous les fournisseurs ou clients.
 
 ### Environnemental
-- **Climat :** La chaleur extrême peut affecter le refroidissement des datacenters et la fiabilité du matériel.
-- **Énergie :** Les coupures d'électricité fréquentes nécessitent des générateurs de secours solides pour les bureaux locaux.
+- **Climat et continuité :** évaluer la chaleur, les inondations, l'exposition côtière, la disponibilité électrique et la résilience des sites pour chaque implantation envisagée. Ne pas supposer des conditions uniformes dans les deux pays.
 
 ### Légal
-- **Protection des Données :** La Convention de Malabo (Union Africaine) et les lois locales (Loi ivoirienne 2013-450, Loi sénégalaise 2008-12) sont fortement inspirées du RGPD mais comportent des spécificités locales (ex: enregistrement local obligatoire).
-- **Régulation Financière :** La BCEAO (Banque Centrale) est stricte sur les règles de Lutte Anti-Blanchiment (LAB) et de Know Your Customer (KYC).
+- **Protection des données :** examiner la loi ivoirienne n° 2013-450 et la loi sénégalaise n° 2008-12, notamment les formalités auprès des autorités et les règles de transfert transfrontalier. La société mère française doit évaluer séparément ses obligations RGPD relatives aux données personnelles de l'UE et à leur transfert hors de l'Union.
+- **Réglementation financière :** cartographier les règles de l'UEMOA et de la BCEAO applicables aux services de paiement, les exigences d'agrément, les obligations LBC/FT, la protection des consommateurs et toute exigence nationale pertinente pour le modèle opérationnel envisagé.
 
 ---
 
-## 2. Analyse des Cinq Forces de Porter : La FinTech en Afrique de l'Ouest
+## 2. Cinq forces de Porter : paiements mobiles sur les marchés ciblés
 
-### Menace de Nouveaux Entrants (Élevée)
-- **Pourquoi :** La barrière à l'entrée est relativement faible. N'importe qui peut lancer une application de mobile money. Cependant, l'obtention d'une licence auprès de la BCEAO constitue une barrière importante.
+### Menace des nouveaux entrants (moyenne à élevée)
+Les produits numériques peuvent être lancés relativement rapidement, mais les agréments, les fonds propres, la conformité, la confiance, la distribution et les intégrations peuvent créer des barrières importantes.
 
-### Pouvoir de Négociation des Fournisseurs (Moyen-Élevé)
-- **Pourquoi :** Les opérateurs télécoms (Orange, MTN) contrôlent les canaux USSD et les cartes SIM. Ils ont un pouvoir immense. S'ils décident de lancer leur propre produit FinTech concurrent, EuroPay pourrait être évincé.
+### Pouvoir de négociation des fournisseurs (moyen à élevé)
+Les opérateurs mobiles, les banques, les processeurs de paiement, les réseaux d'agents et les fournisseurs technologiques peuvent contrôler des dépendances importantes de distribution ou d'infrastructure. Évaluer la concentration et les alternatives réalistes.
 
-### Pouvoir de Négociation des Acheteurs (Élevé)
-- **Pourquoi :** Les clients sont très sensibles au prix. Si un concurrent propose des frais de transaction plus bas, les clients changeront instantanément.
+### Pouvoir de négociation des clients (élevé)
+Les clients et les commerçants peuvent être sensibles aux prix et passer des espèces aux services bancaires ou à des prestataires concurrents. Tester les coûts de changement et la sensibilité aux frais.
 
-### Menace des Produits de Substitution (Élevée)
-- **Pourquoi :** Les espèces restent le principal substitut. Si le réseau de mobile money est en panne, les gens reviennent aux espèces.
+### Menace des produits de substitution (élevée)
+Les espèces, les virements bancaires, les cartes et d'autres services de mobile money peuvent se substituer au service proposé selon le segment de clientèle et le cas d'usage.
 
-### Rivalité Concurrentielle (Élevée)
-- **Pourquoi :** Le marché est encombré. Wave (une application de mobile money à bas coût) a perturbé le marché avec des frais nuls. Les banques traditionnelles lancent également leurs propres applications.
-
+### Rivalité concurrentielle (élevée)
+La concurrence comprend les opérateurs de mobile money, les banques, les établissements de paiement et les fournisseurs fintech. Vérifier les prix, la couverture, les utilisateurs actifs et les fonctionnalités avant de tirer des conclusions sur des concurrents précis.
