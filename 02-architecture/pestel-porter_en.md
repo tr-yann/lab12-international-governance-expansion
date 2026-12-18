@@ -1,51 +1,47 @@
-﻿[Lire en Français](pestel-porter_fr.md) | English Version
+[Lire en Français](pestel-porter_fr.md) | English Version
 
 # Macro-Environment and Industry Analysis
 
-## 1. PESTEL Analysis: West Africa (Côte d'Ivoire & Senegal)
+## 1. PESTEL Analysis: Côte d'Ivoire and Senegal
 
-### Political
-- **Stability:** Both countries are relatively stable compared to their neighbors, but regulatory changes can happen quickly.
-- **Government Initiatives:** Strong push for digitalization and financial inclusion.
+### Political and Regulatory
+- **Policy direction:** Both markets have public initiatives related to digitalisation and financial inclusion. Validate current programmes and regulatory priorities with local sources.
+- **Regulatory change:** Monitor national rules and WAEMU-level requirements; licensing and supervisory expectations depend on the exact payment services and legal structure.
 
 ### Economic
-- **Growth:** High GDP growth and rapidly expanding middle class.
-- **Currency:** The CFA Franc is pegged to the Euro, which reduces exchange rate risk for a European company.
-- **Inflation:** Relatively controlled, but food and energy prices can fluctuate.
+- **Currency:** Côte d'Ivoire and Senegal use the West African CFA franc (XOF), which is pegged to the euro. This reduces direct EUR/XOF exchange-rate volatility but does not remove liquidity, convertibility, inflation, pricing or broader country risks.
+- **Demand and affordability:** Assess income distribution, transaction values, fees, merchant acceptance and customer acquisition costs using current country-level data.
 
 ### Social
-- **Mobile Penetration:** Extremely high mobile phone penetration, but lower smartphone penetration.
-- **Trust:** High reliance on cash, but growing trust in mobile money (Orange Money, MTN MoMo, Wave).
-- **Language:** French is the official language, which is a major advantage for a Paris-based company.
+- **Customer behaviour:** Assess cash use, mobile-money adoption, trust, accessibility and consumer-protection expectations separately in each country.
+- **Language and service design:** French is an official language in both countries, but customer communications and support should reflect local language practices and accessibility needs.
 
 ### Technological
-- **Infrastructure:** Internet connectivity is improving but can be unreliable outside major cities. 4G is widespread, 5G is emerging.
-- **Cybersecurity:** Lower maturity in cybersecurity awareness. High risk of mobile malware and SIM swapping.
+- **Connectivity:** Evaluate mobile coverage, service quality, payment interoperability, power resilience and cloud connectivity by target city and provider.
+- **Cybersecurity and fraud:** Assess SIM-swap, account takeover, social engineering, agent fraud and payment fraud using current threat and loss data. Do not assume that one regional risk profile applies to all providers or customers.
 
 ### Environmental
-- **Climate:** Extreme heat can affect data center cooling and hardware reliability.
-- **Power:** Frequent power outages require solid backup generators for local offices.
+- **Climate and continuity:** Assess heat, flooding, coastal exposure, power availability and physical-site resilience for each proposed location. Do not assume uniform conditions across either country.
 
 ### Legal
-- **Data Protection:** The Malabo Convention (African Union) and local laws (Ivorian Law 2013-450, Senegalese Law 2008-12) are heavily inspired by GDPR but have local specificities (e.g., mandatory local registration).
-- **Financial Regulation:** The BCEAO (Central Bank) is strict on Anti-Money Laundering (AML) and Know Your Customer (KYC) rules.
+- **Data protection:** Review Côte d'Ivoire Law No. 2013-450 and Senegal Law No. 2008-12, including regulator formalities and cross-border transfer rules. The French parent must separately assess GDPR obligations for EU personal data and transfers from the EU.
+- **Financial regulation:** Map BCEAO/WAEMU payment-service rules, authorisation requirements, AML/CFT obligations, consumer protection and any national requirements applicable to the proposed operating model.
 
 ---
 
-## 2. Porter's Five Forces Analysis: FinTech in West Africa
+## 2. Porter's Five Forces: Mobile Payments in the Target Markets
 
-### Threat of New Entrants (High)
-- **Why:** The barrier to entry is relatively low. Anyone can launch a mobile money app. However, obtaining a license from the BCEAO is a significant barrier.
+### Threat of New Entrants (Medium to High)
+Digital products can be launched relatively quickly, but licensing, capital, compliance, trust, distribution and integration requirements can create significant barriers.
 
-### Bargaining Power of Suppliers (Medium-High)
-- **Why:** The telecom operators (Orange, MTN) control the USSD channels and the SIM cards. They have immense power. If they decide to launch their own competing FinTech product, EuroPay could be squeezed out.
+### Bargaining Power of Suppliers (Medium to High)
+Mobile network operators, banks, payment processors, agent networks and technology providers may control important distribution or infrastructure dependencies. Assess concentration and realistic alternatives.
 
 ### Bargaining Power of Buyers (High)
-- **Why:** Customers are highly price-sensitive. If a competitor offers lower transaction fees, customers will switch instantly.
+Customers and merchants may be price-sensitive and able to switch between cash, bank services and competing payment providers. Test switching costs and fee sensitivity.
 
 ### Threat of Substitutes (High)
-- **Why:** Cash is still the primary substitute. If the mobile money network is down, people revert to cash.
+Cash, bank transfers, cards and other mobile-money services may substitute for the proposed service depending on customer segment and use case.
 
 ### Competitive Rivalry (High)
-- **Why:** The market is crowded. Wave (a low-cost mobile money app) has disrupted the market with zero fees. Traditional banks are also launching their own apps.
-
+Competition includes mobile-money operators, banks, payment institutions and fintech providers. Validate pricing, coverage, active users and product features before drawing conclusions about individual competitors.
