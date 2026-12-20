@@ -3,7 +3,7 @@
 # Retour d'Expérience : Lab 12
 
 ## Ce qui a bien fonctionné
-- **TOWS vs. SWOT :** La matrice TOWS m'a forcé à générer des stratégies actionnables. Une analyse SWOT seule reste sur une étagère ; la matrice TOWS est ce que vous présentez réellement au Conseil.
+- **TOWS et SWOT :** La matrice TOWS aide à transformer les facteurs SWOT en options et initiatives stratégiques. Elle complète, sans les remplacer, les données de marché, l'analyse financière, les contributions des parties prenantes locales et l'examen critique du Conseil.
 - **Analyse PESTEL :** Il est facile de supposer que ce qui fonctionne en Europe fonctionne partout. L'analyse PESTEL a mis en évidence des différences locales critiques, telles que l'environnement réglementaire de la BCEAO et la domination des opérateurs télécoms.
 
 ## Ce que je ferais différemment
