@@ -3,7 +3,7 @@
 # Retrospective: Lab 12
 
 ## What Worked Well
-- **TOWS vs. SWOT:** The TOWS matrix forced me to generate actionable strategies. A SWOT analysis alone just sits on a shelf; the TOWS matrix is what you actually present to the Board.
+- **TOWS and SWOT:** TOWS helps translate SWOT factors into strategic options and initiatives. It complements rather than replaces market evidence, financial analysis, local stakeholder input and Board-level challenge.
 - **PESTEL Analysis:** It is easy to assume that what works in Europe works everywhere. The PESTEL analysis highlighted critical local differences, such as the BCEAO regulatory environment and the dominance of telecom operators.
 
 ## What I Would Do Differently
