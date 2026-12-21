@@ -60,3 +60,10 @@ Une entreprise européenne de technologie financière (FinTech) souhaite s'éten
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
 - [cross border market entry governance (EN/FR)](05-governance/cross-border-market-entry-governance_en_fr.md)
+
+
+## Scenario status / Statut du scénario
+
+The expansion case is hypothetical. Market observations, competitor references, regulatory assumptions, partner projections and the 12-month roadmap are starting hypotheses for validation, not current legal advice or verified market research.
+
+Le cas d’expansion est hypothétique. Les observations de marché, références concurrentielles, hypothèses réglementaires, projections partenaires et la feuille de route de 12 mois sont des hypothèses initiales à valider, et non un conseil juridique actuel ni une étude de marché vérifiée.
