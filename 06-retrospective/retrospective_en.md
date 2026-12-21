@@ -7,7 +7,7 @@
 - **PESTEL Analysis:** It is easy to assume that what works in Europe works everywhere. The PESTEL analysis highlighted critical local differences, such as the BCEAO regulatory environment and the dominance of telecom operators.
 
 ## What I Would Do Differently
-- **Stakeholder Mapping:** I would add a "Stakeholder Mapping" exercise to identify the key influencers in Abidjan and Dakar (e.g., local traditional leaders, government ministers, telecom executives). In West Africa, business is built on relationships, not just market analysis.
+- **Stakeholder Mapping:** I would add a "Stakeholder Mapping" exercise to identify the key influencers in Abidjan and Dakar (e.g., local traditional leaders, government ministers, telecom executives). Relationship mapping should be based on stakeholder evidence, local consultation and the specific sector and jurisdiction, rather than broad cultural assumptions.
 - **Competitor Deep Dive:** I would conduct a more detailed analysis of Wave's business model. Understanding exactly how they offer zero-fee transfers would be essential before entering the market.
 
 ## Residual Risks

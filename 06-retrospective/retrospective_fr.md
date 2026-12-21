@@ -7,7 +7,7 @@
 - **Analyse PESTEL :** Il est facile de supposer que ce qui fonctionne en Europe fonctionne partout. L'analyse PESTEL a mis en évidence des différences locales critiques, telles que l'environnement réglementaire de la BCEAO et la domination des opérateurs télécoms.
 
 ## Ce que je ferais différemment
-- **Cartographie des Parties Prenantes :** J'ajouterais un exercice de "Cartographie des Parties Prenantes" pour identifier les influenceurs clés à Abidjan et Dakar (ex: chefs traditionnels locaux, ministres du gouvernement, dirigeants de télécoms). En Afrique de l'Ouest, les affaires se construisent sur les relations, pas seulement sur l'analyse de marché.
+- **Cartographie des Parties Prenantes :** J'ajouterais un exercice de "Cartographie des Parties Prenantes" pour identifier les influenceurs clés à Abidjan et Dakar (ex: chefs traditionnels locaux, ministres du gouvernement, dirigeants de télécoms). La cartographie des relations doit s’appuyer sur des éléments probants concernant les parties prenantes, une consultation locale et les spécificités du secteur et de la juridiction, plutôt que sur des généralisations culturelles.
 - **Analyse Approfondie des Concurrents :** Je mènerais une analyse plus détaillée du modèle économique de Wave. Comprendre exactement comment ils offrent des transferts à frais nuls serait essentiel avant d'entrer sur le marché.
 
 ## Risques Résiduels
