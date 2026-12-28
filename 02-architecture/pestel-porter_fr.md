@@ -24,7 +24,7 @@
 - **Climat et continuité :** évaluer la chaleur, les inondations, l'exposition côtière, la disponibilité électrique et la résilience des sites pour chaque implantation envisagée. Ne pas supposer des conditions uniformes dans les deux pays.
 
 ### Légal
-- **Protection des données :** examiner la loi ivoirienne n° 2013-450 et la loi sénégalaise n° 2008-12, notamment les formalités auprès des autorités et les règles de transfert transfrontalier. La société mère française doit évaluer séparément ses obligations RGPD relatives aux données personnelles de l'UE et à leur transfert hors de l'Union.
+- **Protection des données :** examiner la loi ivoirienne numéro 2013-450 et la loi sénégalaise numéro 2008-12, notamment les formalités auprès des autorités et les règles de transfert transfrontalier. La société mère française doit évaluer séparément ses obligations RGPD relatives aux données personnelles de l'UE et à leur transfert hors de l'Union.
 - **Réglementation financière :** cartographier les règles de l'UEMOA et de la BCEAO applicables aux services de paiement, les exigences d'agrément, les obligations LBC/FT, la protection des consommateurs et toute exigence nationale pertinente pour le modèle opérationnel envisagé.
 
 ---
