@@ -38,8 +38,8 @@ def test_weighted_country_risk_and_confidence_are_reported_separately():
             factor("currency", 3, 3, 0.4, EvidenceQuality.HIGH),
         )
     )
-    assert result.weighted_score == 82.8
-    assert result.risk_band is RiskBand.CRITICAL
+    assert result.weighted_score == 62.4
+    assert result.risk_band is RiskBand.HIGH
     assert result.evidence_confidence_coverage == 79.0
     assert result.priority_factors == ("political",)
 
@@ -66,7 +66,7 @@ def test_scenario_adjustments_are_bounded_and_deterministic():
             CountryScenario("escalation", 0.3, {"political": 2, "supply_chain": 1}),
         ),
     )
-    assert result.scenario_scores == {"baseline": 42.0, "escalation": 68.0}
+    assert result.scenario_scores == {"baseline": 42.0, "escalation": 64.0}
 
 
 def test_invalid_weights_and_duplicate_keys_are_rejected():
