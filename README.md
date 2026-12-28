@@ -1,4 +1,4 @@
-﻿# Lab 12: International Governance and Strategic Expansion
+# Lab 12: International Governance and Strategic Expansion
 
 [English](#english-version) | [Français](#french-version)
 
@@ -54,24 +54,24 @@ Une entreprise européenne de technologie financière (FinTech) souhaite s'éten
 
 ## Geopolitical and country-risk assessment / Évaluation géopolitique et risque pays
 
-- [Country-risk assessment methodology (EN/FR)](07-decision-support/country-risk-model-methodology_en_fr.md)
+- [Country-risk assessment methodology (EN/FR)](07-decision-support/country-risk-model-methodology.en-fr.md)
 - [Deterministic country-risk model](src/lab12/country_risk.py)
 - [Country-risk tests](tests/test_country_risk.py)
 
 ## Quantitative market-entry decision support / Aide quantitative à la décision d'entrée sur un marché
 
-- [Market-entry decision model and methodology (EN/FR)](07-decision-support/market-entry-model-methodology_en_fr.md)
+- [Market-entry decision model and methodology (EN/FR)](07-decision-support/market-entry-model-methodology.en-fr.md)
 - [Deterministic implementation](src/lab12/market_entry_model.py)
 - [Automated tests](tests/test_market_entry_model.py)
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
-- [cross border market entry governance (EN/FR)](05-governance/cross-border-market-entry-governance_en_fr.md)
+- [cross border market entry governance (EN/FR)](05-governance/cross-border-market-entry-governance.en-fr.md)
 
 
 ## Scenario status / Statut du scénario

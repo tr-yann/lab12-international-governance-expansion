@@ -1,4 +1,4 @@
-[Lire en Français](risk-matrix_fr.md) | English Version
+[Lire en Français](risk-matrix.fr.md) | English Version
 
 # Cross-Border Risk Matrix
 

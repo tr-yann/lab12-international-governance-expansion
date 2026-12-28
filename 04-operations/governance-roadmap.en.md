@@ -1,4 +1,4 @@
-[Lire en Français](governance-roadmap_fr.md) | English Version
+[Lire en Français](governance-roadmap.fr.md) | English Version
 
 # 12-Month Governance and Expansion Roadmap
 

@@ -1,4 +1,4 @@
-﻿[Lire en Français](swot-tows_fr.md) | English Version
+[Lire en Français](swot-tows.fr.md) | English Version
 
 # SWOT and TOWS Analysis
 

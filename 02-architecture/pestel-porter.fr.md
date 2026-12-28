@@ -1,4 +1,4 @@
-[Read in English](pestel-porter_en.md) | Version Française
+[Read in English](pestel-porter.en.md) | Version Française
 
 # Analyse du macro-environnement et du secteur
 
