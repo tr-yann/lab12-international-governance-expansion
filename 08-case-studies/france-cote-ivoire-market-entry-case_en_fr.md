@@ -1,4 +1,4 @@
-# France–Côte d'Ivoire market-entry and country-risk case / Étude d'entrée sur le marché France–Côte d'Ivoire
+# France-Côte d'Ivoire market-entry and country-risk case / Étude d'entrée sur le marché France-Côte d'Ivoire
 
 **Research cut-off:** 28 December 2026  
 **Case type:** Desk-research scenario; hypothetical B2B industrial services provider headquartered in France  
@@ -18,13 +18,13 @@ A hypothetical France-based provider of industrial digital, cybersecurity, opera
 
 The hypothesis is that existing industrial, infrastructure, energy, logistics and services activity could support demand for specialist services. This remains a hypothesis: this desk case does not establish a market size, buyer budget, procurement pipeline or competitive position.
 
-The France–Côte d'Ivoire corridor is relevant for trade and investment relationships. French Treasury reporting records 2025 bilateral goods trade of €3.9bn, French exports of €1.6bn and imports of €2.3bn. It reports a French FDI stock of €3.1bn in Côte d'Ivoire in 2025 and more than 1,000 French-linked companies present. These figures demonstrate an established economic corridor, not demand for the hypothetical service. [French Treasury — bilateral relations](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
+The France-Côte d'Ivoire corridor is relevant for trade and investment relationships. French Treasury reporting records 2025 bilateral goods trade of €3.9bn, French exports of €1.6bn and imports of €2.3bn. It reports a French FDI stock of €3.1bn in Côte d'Ivoire in 2025 and more than 1,000 French-linked companies present. These figures demonstrate an established economic corridor, not demand for the hypothetical service. [French Treasury - bilateral relations](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
 
-Ivorian Customs reports 2025 goods exports of CFAF 16,611.6bn, imports of CFAF 11,266.9bn and a trade surplus of CFAF 5,344.8bn. The five leading export product groups represented 74.1% of exports. France was a leading customer and supplier in the customs tables. These figures are Ivorian customs statistics and should not be mechanically reconciled with French customs bilateral figures because the reporting systems and valuation conventions may differ. [Ivorian Customs — foreign trade 2021–2025](https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf).
+Ivorian Customs reports 2025 goods exports of CFAF 16,611.6bn, imports of CFAF 11,266.9bn and a trade surplus of CFAF 5,344.8bn. The five leading export product groups represented 74.1% of exports. France was a leading customer and supplier in the customs tables. These figures are Ivorian customs statistics and should not be mechanically reconciled with French customs bilateral figures because the reporting systems and valuation conventions may differ. [Ivorian Customs - foreign trade 2021-2025](https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf).
 
 ## 3. Macroeconomic and country-risk context
 
-The World Bank country page reports 6.3% real GDP growth in 2025 and a 5.8% projection for 2026 in its current country overview. It notes structural constraints including land-market fragmentation, infrastructure gaps, human-capital weaknesses and limited access to finance. [World Bank — Côte d'Ivoire](https://www.worldbank.org/ext/en/country/cotedivoire).
+The World Bank country page reports 6.3% real GDP growth in 2025 and a 5.8% projection for 2026 in its current country overview. It notes structural constraints including land-market fragmentation, infrastructure gaps, human-capital weaknesses and limited access to finance. [World Bank - Côte d'Ivoire](https://www.worldbank.org/ext/en/country/cotedivoire).
 
 The IMF's 2026 country report expects growth to moderate from 6.5% in 2025 to 6.0% in 2026, with average inflation of 3.3% in 2026 and a current-account deficit of 2.3% of GDP. It describes the 2026 fiscal deficit target as temporarily relaxed to 3.8% of GDP and assesses the risk of debt distress as low after improvement from moderate. The IMF also identifies external uncertainty, oil prices, cocoa receipts and the need for continued fiscal and business-climate reforms. [IMF Country Report 26/171, June 2026](https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf).
 
@@ -43,9 +43,9 @@ The World Bank and IMF projections differ (5.8% versus 6.0% for 2026). The case 
 
 ## 4. Investment-promotion and regulatory transition
 
-The current official investment portal lists Ordinance 2024-857 and describes investment declaration and approval regimes. Its page currently states that the declaration regime covers projects below CFAF 50m and that the approval regime applies from CFAF 200m for larger companies and CFAF 50m for SMEs. It also displays processing time indications. [CEPICI — investment desk and investment code](https://www.cepici.ci/guichet-des-investissements).
+The current official investment portal lists Ordinance 2024-857 and describes investment declaration and approval regimes. Its page currently states that the declaration regime covers projects below CFAF 50m and that the approval regime applies from CFAF 200m for larger companies and CFAF 50m for SMEs. It also displays processing time indications. [CEPICI - investment desk and investment code](https://www.cepici.ci/guichet-des-investissements).
 
-However, the Council of Ministers communiqué of 16 December 2026 records an ordinance establishing a new institutional form for the investment-promotion body, still named CEPICI, and the dissolution of the previous public administrative establishment in preparation for the new structure. The new entity is intended to be the state's single investor entry point. [Presidency of Côte d'Ivoire — Council of Ministers, 16 December 2026](https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/).
+However, the Council of Ministers communiqué of 16 December 2026 records an ordinance establishing a new institutional form for the investment-promotion body, still named CEPICI, and the dissolution of the previous public administrative establishment in preparation for the new structure. The new entity is intended to be the state's single investor entry point. [Presidency of Côte d'Ivoire - Council of Ministers, 16 December 2026](https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/).
 
 **Control point:** do not rely on the current portal's published service times, organisational chart or process assumptions until the new structure confirms its operational procedures. Obtain the current ordinance, implementing decrees, eligibility rules, zone classification, tax/customs treatment and written investor guidance. The model does not make an eligibility determination.
 
@@ -65,11 +65,11 @@ However, the Council of Ministers communiqué of 16 December 2026 records an ord
 
 No target company or transaction is identified. The following is a hypothetical transaction path to connect Lab 12 with Lab 14.
 
-**Scenario A — acquisition of a local industrial-services provider.** A French buyer considers acquiring a majority stake in an Ivorian service provider to gain customer access, engineers, certifications, contracts and local delivery capacity.
+**Scenario A - acquisition of a local industrial-services provider.** A French buyer considers acquiring a majority stake in an Ivorian service provider to gain customer access, engineers, certifications, contracts and local delivery capacity.
 
-**Scenario B — joint venture or minority investment.** The buyer retains technology and key customer relationships while a local partner contributes market access, staff and operational execution.
+**Scenario B - joint venture or minority investment.** The buyer retains technology and key customer relationships while a local partner contributes market access, staff and operational execution.
 
-**Scenario C — commercial partnership without equity.** The buyer tests demand and partner performance before accepting permanent capital exposure.
+**Scenario C - commercial partnership without equity.** The buyer tests demand and partner performance before accepting permanent capital exposure.
 
 A transaction must not proceed to valuation based on revenue multiples or an illustrative DCF until audited financial statements, normalized EBITDA/free cash flow, working-capital seasonality, debt/debt-like items, customer concentration, contract assignability, tax exposures, litigation and contingent liabilities are verified. The Lab 14 DCF model is a calculation framework, not a substitute for quality-of-earnings diligence or a fairness opinion.
 
@@ -124,8 +124,8 @@ Before relying on this case in a live decision, refresh all source data, obtain 
 
 1. IMF, *Côte d'Ivoire: Sixth Review…*, Country Report No. 26/171, June/July 2026: https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf
 2. World Bank, Côte d'Ivoire country overview and macroeconomic indicators: https://www.worldbank.org/ext/en/country/cotedivoire
-3. Direction générale du Trésor, France–Côte d'Ivoire bilateral relations and 2025 trade/FDI data: https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales
-4. Direction générale des Douanes de Côte d'Ivoire, *Note d'analyse sur le commerce extérieur 2021–2025*, November 2026: https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf
+3. Direction générale du Trésor, France-Côte d'Ivoire bilateral relations and 2025 trade/FDI data: https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales
+4. Direction générale des Douanes de Côte d'Ivoire, *Note d'analyse sur le commerce extérieur 2021-2025*, November 2026: https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf
 5. CEPICI official investment portal and current publication of Ordinance 2024-857: https://www.cepici.ci/guichet-des-investissements
 6. Presidency of Côte d'Ivoire, Council of Ministers communiqué of 16 December 2026, institutional reform of investment promotion: https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/
 
@@ -147,13 +147,13 @@ Une entreprise française fictive fournissant des services B2B de numérique ind
 
 L'hypothèse est que l'activité industrielle, les infrastructures, l'énergie, la logistique et les services pourraient générer une demande spécialisée. Cela demeure une hypothèse : cette étude documentaire ne démontre ni taille de marché, ni budget acheteur, ni pipeline d'appels d'offres, ni position concurrentielle.
 
-La relation économique franco-ivoirienne constitue un corridor établi. La Direction générale du Trésor rapporte pour 2025 3,9 Md€ d'échanges de biens, 1,6 Md€ d'exportations françaises et 2,3 Md€ d'importations. Elle estime le stock d'IDE français en Côte d'Ivoire à 3,1 Md€ en 2025 et la présence française à plus de 1 000 entreprises liées à la France. Ces données démontrent un corridor économique, pas la demande pour le service hypothétique. [Trésor — relations bilatérales](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
+La relation économique franco-ivoirienne constitue un corridor établi. La Direction générale du Trésor rapporte pour 2025 3,9 Md€ d'échanges de biens, 1,6 Md€ d'exportations françaises et 2,3 Md€ d'importations. Elle estime le stock d'IDE français en Côte d'Ivoire à 3,1 Md€ en 2025 et la présence française à plus de 1 000 entreprises liées à la France. Ces données démontrent un corridor économique, pas la demande pour le service hypothétique. [Trésor - relations bilatérales](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
 
-Les Douanes ivoiriennes rapportent pour 2025 des exportations de biens de 16 611,6 Md FCFA, des importations de 11 266,9 Md FCFA et un excédent commercial de 5 344,8 Md FCFA. Les cinq premiers groupes de produits exportés représentent 74,1 % des exportations. La France figure parmi les principaux clients et fournisseurs. Ces chiffres proviennent des douanes ivoiriennes et ne doivent pas être rapprochés mécaniquement des statistiques bilatérales françaises, car les systèmes de déclaration et conventions de valorisation peuvent différer. [Douanes ivoiriennes — commerce extérieur 2021–2025](https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf).
+Les Douanes ivoiriennes rapportent pour 2025 des exportations de biens de 16 611,6 Md FCFA, des importations de 11 266,9 Md FCFA et un excédent commercial de 5 344,8 Md FCFA. Les cinq premiers groupes de produits exportés représentent 74,1 % des exportations. La France figure parmi les principaux clients et fournisseurs. Ces chiffres proviennent des douanes ivoiriennes et ne doivent pas être rapprochés mécaniquement des statistiques bilatérales françaises, car les systèmes de déclaration et conventions de valorisation peuvent différer. [Douanes ivoiriennes - commerce extérieur 2021-2025](https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf).
 
 ## 3. Contexte macroéconomique et risque pays
 
-La page pays de la Banque mondiale indique une croissance réelle de 6,3 % en 2025 et une projection de 5,8 % pour 2026 dans sa présentation actuelle. Elle relève notamment la fragmentation du marché foncier, les déficits d'infrastructures, les faiblesses du capital humain et l'accès limité au financement. [Banque mondiale — Côte d'Ivoire](https://www.worldbank.org/ext/en/country/cotedivoire).
+La page pays de la Banque mondiale indique une croissance réelle de 6,3 % en 2025 et une projection de 5,8 % pour 2026 dans sa présentation actuelle. Elle relève notamment la fragmentation du marché foncier, les déficits d'infrastructures, les faiblesses du capital humain et l'accès limité au financement. [Banque mondiale - Côte d'Ivoire](https://www.worldbank.org/ext/en/country/cotedivoire).
 
 Le rapport FMI de 2026 prévoit un ralentissement de la croissance de 6,5 % en 2025 à 6,0 % en 2026, une inflation moyenne de 3,3 % en 2026 et un déficit du compte courant de 2,3 % du PIB. Il décrit un objectif de déficit budgétaire temporairement assoupli à 3,8 % du PIB en 2026 et évalue désormais le risque de surendettement comme faible après son amélioration depuis le niveau modéré. Le FMI relève également l'incertitude extérieure, les prix du pétrole, les recettes du cacao et la nécessité de poursuivre les réformes budgétaires et du climat des affaires. [Rapport FMI 26/171, juin 2026](https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf).
 
@@ -172,9 +172,9 @@ Les projections Banque mondiale et FMI diffèrent (5,8 % contre 6,0 % pour 2026)
 
 ## 4. Transition institutionnelle et cadre de l'investissement
 
-Le portail officiel de l'investissement publie l'ordonnance 2024-857 et décrit les régimes de déclaration et d'agrément. Il indique actuellement un régime de déclaration pour les projets inférieurs à 50 M FCFA et un régime d'agrément à partir de 200 M FCFA pour les grandes entreprises et de 50 M FCFA pour les PME. Il affiche également des indications de délais. [CEPICI — guichet des investissements et code des investissements](https://www.cepici.ci/guichet-des-investissements).
+Le portail officiel de l'investissement publie l'ordonnance 2024-857 et décrit les régimes de déclaration et d'agrément. Il indique actuellement un régime de déclaration pour les projets inférieurs à 50 M FCFA et un régime d'agrément à partir de 200 M FCFA pour les grandes entreprises et de 50 M FCFA pour les PME. Il affiche également des indications de délais. [CEPICI - guichet des investissements et code des investissements](https://www.cepici.ci/guichet-des-investissements).
 
-Toutefois, le communiqué du Conseil des ministres du 16 décembre 2026 indique l'adoption d'une ordonnance créant une nouvelle forme institutionnelle pour l'organe de promotion de l'investissement, toujours dénommé CEPICI, ainsi que la dissolution de l'ancien établissement public administratif en préparation de la nouvelle structure. Cette dernière doit devenir le guichet unique de l'investisseur. [Présidence de la République — Conseil des ministres du 16 décembre 2026](https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/).
+Toutefois, le communiqué du Conseil des ministres du 16 décembre 2026 indique l'adoption d'une ordonnance créant une nouvelle forme institutionnelle pour l'organe de promotion de l'investissement, toujours dénommé CEPICI, ainsi que la dissolution de l'ancien établissement public administratif en préparation de la nouvelle structure. Cette dernière doit devenir le guichet unique de l'investisseur. [Présidence de la République - Conseil des ministres du 16 décembre 2026](https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/).
 
 **Point de contrôle :** ne pas s'appuyer sur les délais, l'organigramme ou les procédures actuellement affichés tant que la nouvelle structure n'a pas confirmé ses modalités opérationnelles. Obtenir l'ordonnance actuelle, les décrets d'application, les règles d'éligibilité, le zonage, le traitement fiscal/douanier et une confirmation écrite. Le modèle ne détermine pas l'éligibilité.
 
@@ -194,11 +194,11 @@ Toutefois, le communiqué du Conseil des ministres du 16 décembre 2026 indique 
 
 Aucune cible ni transaction n'est identifiée. Les scénarios ci-dessous sont hypothétiques et relient le Lab 12 au Lab 14.
 
-**Scénario A — acquisition d'un prestataire local de services industriels.** Un acquéreur français envisage une prise de participation majoritaire afin d'obtenir accès clients, ingénieurs, certifications, contrats et capacité locale.
+**Scénario A - acquisition d'un prestataire local de services industriels.** Un acquéreur français envisage une prise de participation majoritaire afin d'obtenir accès clients, ingénieurs, certifications, contrats et capacité locale.
 
-**Scénario B — coentreprise ou investissement minoritaire.** L'acquéreur conserve la technologie et les relations clients clés tandis qu'un partenaire local apporte accès marché, équipes et exécution.
+**Scénario B - coentreprise ou investissement minoritaire.** L'acquéreur conserve la technologie et les relations clients clés tandis qu'un partenaire local apporte accès marché, équipes et exécution.
 
-**Scénario C — partenariat commercial sans prise de participation.** L'acquéreur teste la demande et la performance du partenaire avant d'accepter une exposition permanente au capital.
+**Scénario C - partenariat commercial sans prise de participation.** L'acquéreur teste la demande et la performance du partenaire avant d'accepter une exposition permanente au capital.
 
 Aucune transaction ne doit passer à la valorisation sur la base de multiples de chiffre d'affaires ou d'un DCF illustratif avant vérification des comptes audités, de l'EBITDA/free cash-flow normalisé, de la saisonnalité du BFR, de la dette et éléments assimilés, de la concentration clients, de la cessibilité des contrats, des risques fiscaux, contentieux et passifs éventuels. Le DCF du Lab 14 est un cadre de calcul, pas un substitut à une due diligence financière ni à un avis d'équité.
 
@@ -253,7 +253,7 @@ Avant toute utilisation dans une décision réelle, actualiser les sources, obte
 
 1. FMI, *Côte d'Ivoire: Sixth Review…*, Country Report No. 26/171, juin/juillet 2026 : https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf
 2. Banque mondiale, page pays et indicateurs macroéconomiques : https://www.worldbank.org/ext/en/country/cotedivoire
-3. Direction générale du Trésor, relations bilatérales France–Côte d'Ivoire et données 2025 commerce/IDE : https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales
-4. Direction générale des Douanes de Côte d'Ivoire, *Note d'analyse sur le commerce extérieur 2021–2025*, novembre 2026 : https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf
+3. Direction générale du Trésor, relations bilatérales France-Côte d'Ivoire et données 2025 commerce/IDE : https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales
+4. Direction générale des Douanes de Côte d'Ivoire, *Note d'analyse sur le commerce extérieur 2021-2025*, novembre 2026 : https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf
 5. CEPICI, portail officiel des investissements et publication actuelle de l'ordonnance 2024-857 : https://www.cepici.ci/guichet-des-investissements
 6. Présidence de la République de Côte d'Ivoire, Conseil des ministres du 16 décembre 2026, réforme institutionnelle de la promotion de l'investissement : https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/
