@@ -52,6 +52,12 @@ Une entreprise européenne de technologie financière (FinTech) souhaite s'éten
 
 </details>
 
+## Quantitative market-entry decision support / Aide quantitative à la décision d'entrée sur un marché
+
+- [Market-entry decision model and methodology (EN/FR)](07-decision-support/market-entry-model-methodology_en_fr.md)
+- [Deterministic implementation](src/lab12/market_entry_model.py)
+- [Automated tests](tests/test_market_entry_model.py)
+
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
 - [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
