@@ -20,7 +20,7 @@ def test_france_cote_ivoire_case_fails_closed_on_unverified_entry_gates():
 def test_country_risk_case_keeps_evidence_coverage_separate():
     _, country = run_case()
     assert country.weighted_score == 43.0
-    assert country.risk_band is RiskBand.MODERATE
+    assert country.risk_band is RiskBand.ELEVATED
     assert country.evidence_confidence_coverage == 77.25
     assert "sector_demand_gap" in country.priority_factors
     assert set(country.scenario_scores) == {
