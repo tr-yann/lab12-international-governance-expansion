@@ -52,6 +52,12 @@ Une entreprise européenne de technologie financière (FinTech) souhaite s'éten
 
 </details>
 
+## Geopolitical and country-risk assessment / Évaluation géopolitique et risque pays
+
+- [Country-risk assessment methodology (EN/FR)](07-decision-support/country-risk-model-methodology_en_fr.md)
+- [Deterministic country-risk model](src/lab12/country_risk.py)
+- [Country-risk tests](tests/test_country_risk.py)
+
 ## Quantitative market-entry decision support / Aide quantitative à la décision d'entrée sur un marché
 
 - [Market-entry decision model and methodology (EN/FR)](07-decision-support/market-entry-model-methodology_en_fr.md)
