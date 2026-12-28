@@ -97,3 +97,25 @@ def test_scores_and_gate_inputs_are_validated():
         criterion("market", 6, 1.0, EvidenceQuality.HIGH)
     with pytest.raises(ValueError, match="gate key and rationale"):
         DecisionGate("", True, "")
+
+
+def test_non_integer_scores_are_rejected():
+    with pytest.raises(ValueError, match="integer from 1 to 5"):
+        Criterion(
+            key="market",
+            label="Market",
+            score=3.5,
+            weight=1.0,
+            evidence_quality=EvidenceQuality.HIGH,
+            evidence_reference="source:market",
+            rationale="Illustrative input.",
+        )
+
+
+def test_scenario_adjustments_cannot_reference_unknown_criteria():
+    with pytest.raises(ValueError, match="unknown criterion keys"):
+        assess_market(
+            (criterion("market", 4, 1.0, EvidenceQuality.HIGH),),
+            (),
+            (Scenario("stress", 1.0, {"unmapped": -1}),),
+        )
