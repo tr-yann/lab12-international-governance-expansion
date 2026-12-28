@@ -1,6 +1,6 @@
 import pytest
 
-from src.lab12.market_entry_model import (
+from lab12.market_entry_model import (
     Criterion,
     DecisionBand,
     DecisionGate,
