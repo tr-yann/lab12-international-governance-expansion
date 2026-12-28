@@ -18,7 +18,7 @@ A hypothetical France-based provider of industrial digital, cybersecurity, opera
 
 The hypothesis is that existing industrial, infrastructure, energy, logistics and services activity could support demand for specialist services. This remains a hypothesis: this desk case does not establish a market size, buyer budget, procurement pipeline or competitive position.
 
-The France-Côte d'Ivoire corridor is relevant for trade and investment relationships. French Treasury reporting records 2025 bilateral goods trade of €3.9bn, French exports of €1.6bn and imports of €2.3bn. It reports a French FDI stock of €3.1bn in Côte d'Ivoire in 2025 and more than 1,000 French-linked companies present. These figures demonstrate an established economic corridor, not demand for the hypothetical service. [French Treasury - bilateral relations](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
+The France-Côte d'Ivoire corridor is relevant for trade and investment relationships. French Treasury reporting records 2025 bilateral goods trade of EUR 3.9bn, French exports of EUR 1.6bn and imports of EUR 2.3bn. It reports a French FDI stock of EUR 3.1bn in Côte d'Ivoire in 2025 and more than 1,000 French-linked companies present. These figures demonstrate an established economic corridor, not demand for the hypothetical service. [French Treasury - bilateral relations](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
 
 Ivorian Customs reports 2025 goods exports of CFAF 16,611.6bn, imports of CFAF 11,266.9bn and a trade surplus of CFAF 5,344.8bn. The five leading export product groups represented 74.1% of exports. France was a leading customer and supplier in the customs tables. These figures are Ivorian customs statistics and should not be mechanically reconciled with French customs bilateral figures because the reporting systems and valuation conventions may differ. [Ivorian Customs - foreign trade 2021-2025](https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf).
 
@@ -122,7 +122,7 @@ Before relying on this case in a live decision, refresh all source data, obtain 
 
 ## 10. Source register
 
-1. IMF, *Côte d'Ivoire: Sixth Review…*, Country Report No. 26/171, June/July 2026: https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf
+1. IMF, *Côte d'Ivoire: Sixth Review...*, Country Report No. 26/171, June/July 2026: https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf
 2. World Bank, Côte d'Ivoire country overview and macroeconomic indicators: https://www.worldbank.org/ext/en/country/cotedivoire
 3. Direction générale du Trésor, France-Côte d'Ivoire bilateral relations and 2025 trade/FDI data: https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales
 4. Direction générale des Douanes de Côte d'Ivoire, *Note d'analyse sur le commerce extérieur 2021-2025*, November 2026: https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf
@@ -147,7 +147,7 @@ Une entreprise française fictive fournissant des services B2B de numérique ind
 
 L'hypothèse est que l'activité industrielle, les infrastructures, l'énergie, la logistique et les services pourraient générer une demande spécialisée. Cela demeure une hypothèse : cette étude documentaire ne démontre ni taille de marché, ni budget acheteur, ni pipeline d'appels d'offres, ni position concurrentielle.
 
-La relation économique franco-ivoirienne constitue un corridor établi. La Direction générale du Trésor rapporte pour 2025 3,9 Md€ d'échanges de biens, 1,6 Md€ d'exportations françaises et 2,3 Md€ d'importations. Elle estime le stock d'IDE français en Côte d'Ivoire à 3,1 Md€ en 2025 et la présence française à plus de 1 000 entreprises liées à la France. Ces données démontrent un corridor économique, pas la demande pour le service hypothétique. [Trésor - relations bilatérales](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
+La relation économique franco-ivoirienne constitue un corridor établi. La Direction générale du Trésor rapporte pour 2025 3,9 Md EUR d'échanges de biens, 1,6 Md EUR d'exportations françaises et 2,3 Md EUR d'importations. Elle estime le stock d'IDE français en Côte d'Ivoire à 3,1 Md EUR en 2025 et la présence française à plus de 1 000 entreprises liées à la France. Ces données démontrent un corridor économique, pas la demande pour le service hypothétique. [Trésor - relations bilatérales](https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales).
 
 Les Douanes ivoiriennes rapportent pour 2025 des exportations de biens de 16 611,6 Md FCFA, des importations de 11 266,9 Md FCFA et un excédent commercial de 5 344,8 Md FCFA. Les cinq premiers groupes de produits exportés représentent 74,1 % des exportations. La France figure parmi les principaux clients et fournisseurs. Ces chiffres proviennent des douanes ivoiriennes et ne doivent pas être rapprochés mécaniquement des statistiques bilatérales françaises, car les systèmes de déclaration et conventions de valorisation peuvent différer. [Douanes ivoiriennes - commerce extérieur 2021-2025](https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf).
 
@@ -251,7 +251,7 @@ Avant toute utilisation dans une décision réelle, actualiser les sources, obte
 
 ## 10. Registre des sources
 
-1. FMI, *Côte d'Ivoire: Sixth Review…*, Country Report No. 26/171, juin/juillet 2026 : https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf
+1. FMI, *Côte d'Ivoire: Sixth Review...*, Country Report No. 26/171, juin/juillet 2026 : https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/171/article-A000-en.pdf
 2. Banque mondiale, page pays et indicateurs macroéconomiques : https://www.worldbank.org/ext/en/country/cotedivoire
 3. Direction générale du Trésor, relations bilatérales France-Côte d'Ivoire et données 2025 commerce/IDE : https://www.tresor.economie.gouv.fr/Pays/CI/relations-bilaterales
 4. Direction générale des Douanes de Côte d'Ivoire, *Note d'analyse sur le commerce extérieur 2021-2025*, novembre 2026 : https://apps.douanes.ci/sites/default/files/03-commerce_exterieur_2021-2025.pdf
