@@ -1,3 +1,8 @@
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "examples"))
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "examples"))
 from france_cote_ivoire_case import run_case
 from lab12.market_entry_model import DecisionBand
 from lab12.country_risk import RiskBand
