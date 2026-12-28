@@ -92,7 +92,7 @@ The accompanying Python example uses the existing Lab 12 market-entry and countr
 - Market-entry weighted score: 52.5/100 (conditional central score).
 - Mandatory entry gates failed: 5 of 5.
 - Model decision band: NO_GO for irreversible entry commitment.
-- Country-risk illustrative score: 43.0/100 (moderate under the model's declared scale).
+- Country-risk illustrative score: 43.0/100 (elevated under the model's declared scale).
 - Evidence-confidence coverage: 77.25%, reported separately from risk.
 
 The ratings and scenario probabilities are provisional analyst assumptions for a reproducible training case. They are not official country ratings, forecasts, statistical confidence intervals, or a recommendation about an actual investment. The model's NO_GO result is driven by unverified customer demand, investment-authority transition, legal/tax/data review, partner due diligence and operational delivery.
@@ -221,7 +221,7 @@ L'exemple Python associé utilise les moteurs existants d'entrée sur le marché
 - Score pondéré d'entrée : 52,5/100 (score central conditionnel).
 - Seuils obligatoires non satisfaits : 5 sur 5.
 - Décision du modèle : NO-GO pour un engagement irréversible.
-- Score illustratif de risque pays : 43,0/100 (modéré selon l'échelle déclarée du modèle).
+- Score illustratif de risque pays : 43,0/100 (élevé selon l'échelle déclarée du modèle).
 - Couverture de confiance des preuves : 77,25 %, présentée séparément du risque.
 
 Les notations et probabilités de scénarios sont des hypothèses provisoires d'analyste destinées à un cas pédagogique reproductible. Elles ne constituent ni une notation officielle du pays, ni une prévision, ni un intervalle de confiance statistique, ni une recommandation relative à un investissement réel. Le résultat NO-GO découle de la demande non vérifiée, de la transition de l'autorité d'investissement, de la revue juridique/fiscale/données, de la due diligence partenaire et de la capacité de prestation locale.
