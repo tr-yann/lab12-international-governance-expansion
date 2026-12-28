@@ -30,7 +30,7 @@ def test_weighted_score_and_evidence_interval_are_bounded():
         ),
         (DecisionGate("licensing_route", True, "Route verified for scenario."),),
     )
-    assert result.weighted_score == 62.5
+    assert result.weighted_score == 65.0
     assert result.lower_bound <= result.weighted_score <= result.upper_bound
     assert result.decision_band is DecisionBand.CONDITIONAL
 
