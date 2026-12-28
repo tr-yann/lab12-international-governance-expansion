@@ -38,8 +38,10 @@ class Criterion:
     def __post_init__(self) -> None:
         if not self.key.strip() or not self.label.strip():
             raise ValueError("criterion key and label must be non-empty")
-        if not 1 <= self.score <= 5:
+        if not isinstance(self.score, int) or isinstance(self.score, bool) or not 1 <= self.score <= 5:
             raise ValueError("criterion score must be an integer from 1 to 5")
+        if not isinstance(self.evidence_quality, EvidenceQuality):
+            raise ValueError("evidence_quality must be an EvidenceQuality value")
         if not 0 < self.weight <= 1:
             raise ValueError("criterion weight must be greater than 0 and at most 1")
         if not self.evidence_reference.strip():
@@ -70,8 +72,8 @@ class Scenario:
             raise ValueError("scenario key must be non-empty")
         if not 0 <= self.probability <= 1:
             raise ValueError("scenario probability must be between 0 and 1")
-        if any(not -4 <= value <= 4 for value in self.score_adjustments.values()):
-            raise ValueError("scenario adjustments must be between -4 and 4")
+        if any(not isinstance(value, int) or isinstance(value, bool) or not -4 <= value <= 4 for value in self.score_adjustments.values()):
+            raise ValueError("scenario adjustments must be integers between -4 and 4")
 
 
 @dataclass(frozen=True)
@@ -118,6 +120,9 @@ def assess_market(
         scenario_keys = [scenario.key for scenario in scenarios]
         if len(scenario_keys) != len(set(scenario_keys)):
             raise ValueError("scenario keys must be unique")
+        known_criterion_keys = {item.key for item in criteria}
+        if any(set(scenario.score_adjustments) - known_criterion_keys for scenario in scenarios):
+            raise ValueError("scenario adjustments contain unknown criterion keys")
         if not isclose(
             sum(scenario.probability for scenario in scenarios),
             1.0,
