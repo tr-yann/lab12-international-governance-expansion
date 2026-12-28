@@ -1,4 +1,4 @@
-# Lab 12 — Dual-door pathway application / Application aux parcours des deux portes
+# Lab 12 - Dual-door pathway application / Application aux parcours des deux portes
 
 **Identity / Identité:** Door B primary; Door A supporting. / Porte B principale ; Porte A contributive.
 
@@ -14,7 +14,7 @@ Stratégie internationale, sélection des marchés, modes d'entrée, modèles op
 |---|---|---|
 | Employment / Emploi | **Primary** | Senior international strategy, expansion, transformation and country-risk case. Demonstrate market selection, entry-mode trade-offs, risk ownership, operating-model design and executive decision support. |
 | Consulting / Conseil et entrepreneuriat | **Primary** | Scoped market-entry and country-risk advisory: client mandate, market hypotheses, source register, regulatory/legal review boundaries, stakeholder map, partner due diligence, options analysis, implementation roadmap and decision brief. |
-| Doctoral research / Recherche doctorale | **Primary** | Non-AI research direction: internationalisation strategy, institutional context, geopolitical uncertainty and organisational governance. Candidate question: how do firms govern market-entry decisions when institutional and geopolitical risks are volatile? Desk-based proposal only until data access, ethics and empirical method are approved. |
+| Doctoral research / Recherche doctorale | **Primary** | Non-automated decision systems research direction: internationalisation strategy, institutional context, geopolitical uncertainty and organisational governance. Candidate question: how do firms govern market-entry decisions when institutional and geopolitical risks are volatile? Desk-based proposal only until data access, ethics and empirical method are approved. |
 | Institutional and international / Institutionnel et international | **Primary** | Cross-border programme design, local stakeholder governance, jurisdictional mapping, public/private coordination and adaptation limits across countries. |
 | Enterprise development / Développement d'entreprise | **Primary** | Market-entry business case, entry-mode comparison, scenario sensitivity, investment sequencing, partner strategy and value-driver assumptions. |
 
